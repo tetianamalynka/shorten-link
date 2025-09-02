@@ -1,0 +1,38 @@
+{
+  "name": "shorten-link",
+  "version": "1.0.0",
+  "description": "shorten the link and make it more appealing for design purposes",
+  "main": "app.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=proaction node app.js",
+    "server": "nodemon app.js",
+    "client": "npm run start --prefix client",
+    "client:install": "npm install --prefix client",
+    "client:build": "npm run build --prefix client",
+    "dev": "cross-env NODE_ENV=development concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": [
+    "mern",
+    "express",
+    "mongodb",
+    "react",
+    "nodejs",
+    "link"
+  ],
+  "author": "Tetiana Malynka <tetianamalynka@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "config": "^4.1.1",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "shortid": "^2.2.17",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "nodemon": "^3.1.10"
+  }
+}

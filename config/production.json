@@ -1,0 +1,6 @@
+{
+    "port" : 5000,
+    "jwtSecret" : "key is key n=but not is key",
+    "mongoUri": "mongodb+srv://tetianamalynka:43212343@cluster0.1aixcgo.mongodb.net/shorten_link?retryWrites=true&w=majority&appName=Cluster0", 
+    "baseUrl": "http://localhost:5000"
+}
