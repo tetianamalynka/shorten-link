@@ -12,8 +12,8 @@ export const useAuth = () => {
         setUserId(id)
 
         localStorage.setItem(storageName, JSON.stringify({
-            userId: id,        // ← fix: використовуй аргументи
-            token: jwtToken    // ← fix: а не стан
+            userId: id,        
+            token: jwtToken    
         }))
     }, [] )
 

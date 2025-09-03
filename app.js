@@ -6,7 +6,7 @@ const path = require('path')
 
 const app = express()
 
-app.use(express.json({ extened: true})) // new — парсить JSON з body
+app.use(express.json({ extened: true}))
 
 app.use('/api/auth', require('./routes/auth.routes'))
 app.use('/api/link', require('./routes/link.routes'))

@@ -8,10 +8,9 @@ export const useHttp = () => {
         setLoading(true)
         
         try{
-            // перед fetch:
-            if (body && typeof body === 'object') {        // new
-                headers = { 'Content-Type': 'application/json', ...headers } // new
-                body = JSON.stringify(body)                  // new
+            if (body && typeof body === 'object') {        
+                headers = { 'Content-Type': 'application/json', ...headers } 
+                body = JSON.stringify(body)                  
             }
             const response = await fetch(url, { method, body, headers })
 

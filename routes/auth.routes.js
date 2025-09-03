@@ -17,8 +17,8 @@ router.post(
     try {
     //console.log ('Body check:', req.body) //data test
 
-      const errors = validationResult(req)            // <-- FIX: errors, не error
-      if (!errors.isEmpty()) {                        // <-- FIX
+      const errors = validationResult(req)            
+      if (!errors.isEmpty()) {                        
         return res.status(400).json({
           errors: errors.array(),
           message: 'Некоректні дані при реєстрації.'
@@ -35,7 +35,7 @@ router.post(
       const user = new User({ email, password: hashedPassword })
       await user.save()
 
-      res.status(201).json({ message: 'Користувач створений' }) // <-- FIX: крапка замість коми
+      res.status(201).json({ message: 'Користувач створений' }) 
     } catch (e) {
       res.status(500).json({ message: 'Щось пішло не так, спробуйте знову.' })
     }
@@ -51,8 +51,8 @@ router.post(
   ],
   async (req, res) => {
     try {
-      const errors = validationResult(req)            // <-- FIX: errors, не error
-      if (!errors.isEmpty()) {                        // <-- FIX
+      const errors = validationResult(req)            
+      if (!errors.isEmpty()) {                        
         return res.status(400).json({
           errors: errors.array(),
           message: 'Некоректні дані при вході.'
